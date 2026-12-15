@@ -13,7 +13,7 @@ New here? Read [How to run it](docs/1_How_to_Run.pdf) and [How it works](docs/2_
 ## Setup
 
 1. Install uv, then open a new terminal:
-   `powershell -c "irm https://astral.sh/uv/install.ps1 | iex"`
+   `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 2. `git clone <repo>`, then `cd deskagent`
 3. `copy .env.example .env`, then paste your Groq key into `.env` (free at [console.groq.com](https://console.groq.com/keys)).
    Keep the key out of `.env.example`, because git tracks that file.
