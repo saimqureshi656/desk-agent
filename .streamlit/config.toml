@@ -1,0 +1,16 @@
+[server]
+# The app can open files on this PC, so never expose it to the network.
+address = "localhost"
+showEmailPrompt = false
+maxUploadSize = 20
+# Reloading code mid-chat would break the cards already on screen. Restart after editing code.
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "minimal"  # no "Deploy" button
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2563eb"

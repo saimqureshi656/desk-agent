@@ -1,0 +1,52 @@
+{
+  "personal": {
+    "name": "Ayesha Khan",
+    "email": "ayesha.khan@example.com",
+    "phone": "+92 300 0000000",
+    "location": "Lahore, Pakistan",
+    "linkedin": "linkedin.com/in/ayesha-khan-example",
+    "github": "github.com/ayesha-khan-example",
+    "summary": "Final-year Computer Science student who enjoys building practical web applications and clean, well-tested back ends."
+  },
+  "education": [
+    {
+      "degree": "BS Computer Science",
+      "institute": "University of Lahore",
+      "start": "2023",
+      "end": "2027",
+      "grade": "CGPA 3.5/4.0"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Teaching Assistant, Programming Fundamentals",
+      "company": "University of Lahore",
+      "start": "Sep 2025",
+      "end": "Jan 2026",
+      "bullets": [
+        "Guided first-year students through weekly C++ lab exercises and debugging sessions.",
+        "Graded assignments and gave written feedback on code style and correctness."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Library Management System",
+      "tech": ["Java", "MySQL"],
+      "description": "Desktop application for issuing, returning and searching books, backed by a normalized relational database.",
+      "link": ""
+    },
+    {
+      "name": "Weather Dashboard",
+      "tech": ["JavaScript", "HTML", "CSS"],
+      "description": "Responsive web page that shows live forecasts from a public weather API.",
+      "link": ""
+    }
+  ],
+  "skills": {
+    "Languages": ["C++", "Java", "JavaScript", "SQL"],
+    "Tools": ["Git", "VS Code", "MySQL"]
+  },
+  "certifications": [],
+  "achievements": ["Runner-up in the department's annual programming contest"]
+}

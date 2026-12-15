@@ -1,0 +1,26 @@
+[project]
+name = "deskagent"
+version = "1.0.0"
+description = "Local desktop AI agent: finds files, organizes folders and keeps your CV up to date."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fpdf2>=2.8",
+    "openai>=3.0",
+    "pillow>=11.0",
+    "pydantic>=2.9",
+    "pypdf>=5.1",
+    "python-docx>=1.1",
+    "python-dotenv>=1.0",
+    "streamlit>=1.52",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
