@@ -14,7 +14,7 @@ New here? Read [How to run it](docs/1_How_to_Run.pdf) and [How it works](docs/2_
 
 1. Install uv, then open a new terminal:
    `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
-2. `git clone <repo>`, then `cd deskagent`
+2. `git clone https://github.com/saimqureshi656/desk-agent.git`, then `cd desk-agent`
 3. `copy .env.example .env`, then paste your Groq key into `.env` (free at [console.groq.com](https://console.groq.com/keys)).
    Keep the key out of `.env.example`, because git tracks that file.
 4. Optional, for instant whole-PC search: install and start Everything from [voidtools.com](https://www.voidtools.com),
